@@ -1,0 +1,16 @@
+server:
+  port: 8888
+
+spring:
+  application:
+    name: halms-config-server
+
+  cloud:
+    config:
+      server:
+        git:
+          uri: file:/Users/rahulsingh/Desktop/halms-config-repo
+          default-label: main
+
+
+

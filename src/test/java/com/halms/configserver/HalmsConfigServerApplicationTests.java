@@ -1,0 +1,13 @@
+package com.halms.configserver;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class HalmsConfigServerApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
